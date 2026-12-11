@@ -1083,6 +1083,18 @@ cc_prebuilt_binary {
             srcs: [
                 "proprietary/vendor/bin/hw/gpsd",
             ],
+            shared_libs: [
+                "libandroid_net",
+                "libc",
+                "libc++",
+                "libcrypto",
+                "libcurl",
+                "libdl",
+                "liblog",
+                "libm",
+                "libssl",
+                "libz",
+            ],
         },
     },
     compile_multilib: "64",
